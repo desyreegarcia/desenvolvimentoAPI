@@ -1,0 +1,15 @@
+C:\Users\desyr\HelloWorld\numericos\obj\Debug\net9.0\numericos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\desyr\HelloWorld\numericos\obj\Debug\net9.0\numericos.AssemblyInfoInputs.cache
+C:\Users\desyr\HelloWorld\numericos\obj\Debug\net9.0\numericos.AssemblyInfo.cs
+C:\Users\desyr\HelloWorld\numericos\obj\Debug\net9.0\numericos.csproj.CoreCompileInputs.cache
+C:\Users\desyr\HelloWorld\numericos\obj\Debug\net9.0\numericos.sourcelink.json
+C:\Users\desyr\HelloWorld\numericos\bin\Debug\net9.0\numericos.exe
+C:\Users\desyr\HelloWorld\numericos\bin\Debug\net9.0\numericos.deps.json
+C:\Users\desyr\HelloWorld\numericos\bin\Debug\net9.0\numericos.runtimeconfig.json
+C:\Users\desyr\HelloWorld\numericos\bin\Debug\net9.0\numericos.dll
+C:\Users\desyr\HelloWorld\numericos\bin\Debug\net9.0\numericos.pdb
+C:\Users\desyr\HelloWorld\numericos\obj\Debug\net9.0\numericos.dll
+C:\Users\desyr\HelloWorld\numericos\obj\Debug\net9.0\refint\numericos.dll
+C:\Users\desyr\HelloWorld\numericos\obj\Debug\net9.0\numericos.pdb
+C:\Users\desyr\HelloWorld\numericos\obj\Debug\net9.0\numericos.genruntimeconfig.cache
+C:\Users\desyr\HelloWorld\numericos\obj\Debug\net9.0\ref\numericos.dll
